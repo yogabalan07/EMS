@@ -1,0 +1,13 @@
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\config\CorsConfig.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\controller\EmployeeController.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\dto\EmployeeRequest.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\dto\EmployeeResponse.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\EmployeeManagementApplication.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\entity\Employee.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\exception\DuplicateEmailException.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\exception\ErrorResponse.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\exception\GlobalExceptionHandler.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\exception\ResourceNotFoundException.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\repository\EmployeeRepository.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\service\EmployeeService.java
+C:\Users\HP\Downloads\ems\backend\src\main\java\com\ems\service\EmployeeServiceImpl.java
